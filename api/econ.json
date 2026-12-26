@@ -1,0 +1,708 @@
+{
+  "generated_at": "2026-12-26T20:27:37.793235+09:00",
+  "macro_topics": [
+    {
+      "count": 4,
+      "description": "국제 유가·원자재 흐름과 한국 물가·무역수지 영향",
+      "icon": "◐",
+      "items": [
+        {
+          "id": "https://www.mk.co.kr/news/economy/12242576",
+          "link": "https://www.mk.co.kr/news/economy/12242576",
+          "published": "2026-12-24T18:01:00+09:00",
+          "published_dt": "2026-12-24T18:01:00+09:00",
+          "source": "매일경제 경제",
+          "source_category": "경제",
+          "summary": "정부가 중동 전쟁으로 석유 판매가에 상한을 두면서 올해 3분기에 발생한 정유사의 손실을 보전하기 위해 1조78억원을 지급하기로 했다. 정부가 국제유가 하락분보다 국내 기름값을 더 ..",
+          "title": "'석유 최고가격제' 정유사에 1조 손실보상"
+        },
+        {
+          "id": "https://www.yna.co.kr/view/AKR20261224116100003",
+          "link": "https://www.yna.co.kr/view/AKR20261224116100003",
+          "published": "2026-12-24T18:00:02+09:00",
+          "published_dt": "2026-12-24T18:00:02+09:00",
+          "source": "연합뉴스 산업",
+          "source_category": "산업",
+          "summary": "(세종=연합뉴스) 김동호 기자 = 정부가 석유 최고가격을 앞으로 2주간 더 동결하기로 했다. 산업부는 국제유가 안정에 따라 제도 시행 종료를 검...",
+          "title": "석유 최고가, 2주 더 동결…국제유가 보며 단계적 종료 수순"
+        },
+        {
+          "id": "https://www.yna.co.kr/view/AKR20261225006100072",
+          "link": "https://www.yna.co.kr/view/AKR20261225006100072",
+          "published": "2026-12-25T05:32:07+09:00",
+          "published_dt": "2026-12-25T05:32:07+09:00",
+          "source": "연합뉴스 국제",
+          "source_category": "글로벌",
+          "summary": "(뉴욕=연합뉴스) 김연숙 특파원 = 24일(현지시간) 국제유가는 이란에 대한 즉각적인 군사 행동 가능성을 배제한 도널드 트럼프 미국 대통령의 발...",
+          "title": "국제유가, 트럼프 대이란 신중론 속 혼조…WTI 0.4%↓"
+        },
+        {
+          "id": "https://www.mk.co.kr/news/economy/12242135",
+          "link": "https://www.mk.co.kr/news/economy/12242135",
+          "published": "2026-12-24T13:45:33+09:00",
+          "published_dt": "2026-12-24T13:45:33+09:00",
+          "source": "매일경제 경제",
+          "source_category": "경제",
+          "summary": "박정석 한국해운협회 회장 신년사 IMO 규제 지연에 친환경 선대 불확실성 대형선 발주 폭증… 내년 운임 하락 압력 원유·LNG 국적선 수송 확대, 인센티브 추진 해운·조선 상생..",
+          "title": "공급과잉·규제 불확실성 ‘이중고’… 해운업계 총력 대응"
+        }
+      ],
+      "kr_comment": "유가 상승은 원유 전량을 수입하는 한국의 무역수지와 물가에 직접 타격을 줍니다. 정유·항공·해운 등 유가 민감 업종의 실적 변동성도 커집니다.",
+      "name": "유가·원자재"
+    },
+    {
+      "count": 4,
+      "description": "연준 통화정책 방향과 한국 금리·환율 파급",
+      "icon": "▤",
+      "items": [
+        {
+          "id": "https://www.yna.co.kr/view/AKR20261225016900009",
+          "link": "https://www.yna.co.kr/view/AKR20261225016900009",
+          "published": "2026-12-25T08:59:42+09:00",
+          "published_dt": "2026-12-25T08:59:42+09:00",
+          "source": "연합뉴스 국제",
+          "source_category": "글로벌",
+          "summary": "(서울=연합뉴스) 정주호 기자 = 미국 달러화가 연방준비제도(Fed·연준)의 추가 금리 인상 전망에 힘입어 2022년 이후 최대 연간 상승률 기...",
+          "title": "올해 달러 7.9% 뛰었다…4년만 최대 상승률 눈앞"
+        },
+        {
+          "id": "https://www.mk.co.kr/news/economy/12243086",
+          "link": "https://www.mk.co.kr/news/economy/12243086",
+          "published": "2026-12-26T06:23:47+09:00",
+          "published_dt": "2026-12-26T06:23:47+09:00",
+          "source": "매일경제 국제",
+          "source_category": "글로벌",
+          "summary": "누리엘 루비니 美뉴욕대 교수 인터뷰 美빅테크 막대한 이익 창출 연준이 기준금리 더 올려도 글로벌 투자 자금 미국으로 과잉 생산에 中경제 먹구름 잠재성장률 3%대 하락 우려 비트코인..",
+          "title": "“한국은 인구감소 걱정할 필요 없다”…닥터둠의 ‘장미빛 전망’"
+        },
+        {
+          "id": "https://www.mk.co.kr/news/world/12243018",
+          "link": "https://www.mk.co.kr/news/world/12243018",
+          "published": "2026-12-25T17:31:07+09:00",
+          "published_dt": "2026-12-25T17:31:07+09:00",
+          "source": "매일경제 국제",
+          "source_category": "글로벌",
+          "summary": "2026년 한 해를 관통한 이슈인 인공지능(AI) 투자 논란에 전 세계를 다시 지정학적 소용돌이로 몰아넣은 이란 전쟁, 하반기부터 고금리 공포를 몰고온 연방준비제도(연준·Fed)의..",
+          "title": "\"고금리에도 AI 붐 안 꺾여…데이터센터 수요가 공급 압도\""
+        },
+        {
+          "id": "CBMijgFBVV95cUxPWkxBYkFEN1JzWmtjY2ZDajVFalpyTGNFaFNwd3dIWUJMRkRBeG4zbTVOR0NMVFVTdWpIcGZDdURrTnpNYVE5cFBFd2dGbTh2dGRhWlZyXzJDdWx5QldCQmN4RmlVUWV5YVYtZVowTDhUM1hlWFFYTVVHeTRjS1NvQk04ek9aS0ZLQ0UxOVZ3",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWkxBYkFEN1JzWmtjY2ZDajVFalpyTGNFaFNwd3dIWUJMRkRBeG4zbTVOR0NMVFVTdWpIcGZDdURrTnpNYVE5cFBFd2dGbTh2dGRhWlZyXzJDdWx5QldCQmN4RmlVUWV5YVYtZVowTDhUM1hlWFFYTVVHeTRjS1NvQk04ek9aS0ZLQ0UxOVZ3?oc=5",
+          "published": "2026-12-25T04:15:45+00:00",
+          "published_dt": "2026-12-25T04:15:45+00:00",
+          "source": "Google News - US Economy",
+          "source_category": "글로벌",
+          "summary": "Wall Street Expects Fed to Raise Rates Twice Starting January 조선일보",
+          "title": "Wall Street Expects Fed to Raise Rates Twice Starting January - 조선일보"
+        }
+      ],
+      "kr_comment": "미국 기준금리가 한국보다 높은 상태가 이어지면 원·달러 환율 상승 압력이 커지고, 외국인 자금 이탈 가능성이 코스피에 부담으로 작용할 수 있습니다. 한국은행도 미국과의 금리차를 고려해 인하를 자제하는 경향이 있습니다.",
+      "name": "통화정책·금리"
+    },
+    {
+      "count": 2,
+      "description": "미국 물가 지표와 금리 경로에 대한 시사점",
+      "icon": "◈",
+      "items": [
+        {
+          "id": "https://www.mk.co.kr/news/business/12241916",
+          "link": "https://www.mk.co.kr/news/business/12241916",
+          "published": "2026-12-24T08:34:24+09:00",
+          "published_dt": "2026-12-24T08:34:24+09:00",
+          "source": "매일경제 증권",
+          "source_category": "증시",
+          "summary": "불앤베어 플러스미국의 11월 개인소비지출(PCE) 물가지수가 전년 대비 3.8%, 근원 물가는 3.4% 오르며 모두 시장 예상치를 웃돌았습니다. 케빈 워시 연준 의장이 기조적인 인..",
+          "title": "머스크 “27년은 기괴할 것” ... 올트먼, AI 규제필요"
+        },
+        {
+          "id": "https://www.yna.co.kr/view/AKR20261225013500072",
+          "link": "https://www.yna.co.kr/view/AKR20261225013500072",
+          "published": "2026-12-25T08:03:05+09:00",
+          "published_dt": "2026-12-25T08:03:05+09:00",
+          "source": "연합뉴스 국제",
+          "source_category": "글로벌",
+          "summary": "(뉴욕=연합뉴스) 임수정 특파원 = 올해 미·이란 전쟁과 인플레이션 재점화, 인공지능(AI) 투자 거품 논란 등으로 금융시장 변동성이 극심했던 ...",
+          "title": "내년 美증시 전망 '극과 극'…격차 금융위기 이후 두번째"
+        }
+      ],
+      "kr_comment": "미국 물가가 높게 유지되면 금리 인하 시점이 지연되어 달러 강세·원화 약세로 이어질 수 있습니다. 원화 약세는 수입물가를 밀어올려 국내 물가에도 부담을 줍니다.",
+      "name": "물가·인플레이션"
+    },
+    {
+      "count": 1,
+      "description": "미국 고용·성장 지표로 보는 경기 사이클",
+      "icon": "◉",
+      "items": [
+        {
+          "id": "https://www.yna.co.kr/view/AKR20261225009500071",
+          "link": "https://www.yna.co.kr/view/AKR20261225009500071",
+          "published": "2026-12-25T07:50:16+09:00",
+          "published_dt": "2026-12-25T07:50:16+09:00",
+          "source": "연합뉴스 국제",
+          "source_category": "글로벌",
+          "summary": "(워싱턴=연합뉴스) 백나리 특파원 = 도널드 트럼프 미국 대통령은 24일(현지시간) 사무직 일자리의 해외 이전을 억제하기 위한 방안 마련을 지시...",
+          "title": "美기업도 압박하는 트럼프…고임금 사무직 해외이전 억제 추진"
+        }
+      ],
+      "kr_comment": "미국 고용이 견조하면 연준의 금리 인하 명분이 약해져 긴축 기조가 길어질 수 있습니다. 반대로 경기 둔화 신호는 수출 의존도가 높은 한국 경제에 직접적 부담이 됩니다.",
+      "name": "고용·경기"
+    }
+  ],
+  "sector_topics": [
+    {
+      "count": 28,
+      "description": "미국 반도체 정책·업황과 한국 반도체 밸류체인",
+      "icon": "▣",
+      "items": [
+        {
+          "id": "https://www.mk.co.kr/news/stock/12242729",
+          "link": "https://www.mk.co.kr/news/stock/12242729",
+          "published": "2026-12-25T09:46:13+09:00",
+          "published_dt": "2026-12-25T09:46:13+09:00",
+          "source": "매일경제 증권",
+          "source_category": "증시",
+          "summary": "JP모건, 1만2500서 7200으로 하향 골드만삭스·씨티도 목표치 7500 제시 올해 외국인 코스피서 232조 순매도 AI 투자 수익성 논란에 투자심리 위축 반도체 업황 개선 전..",
+          "title": "“코스피 1만 간다던 월가의 변심”…외국계 증권사 내년 전망 보니"
+        },
+        {
+          "id": "https://www.mk.co.kr/news/world/12241958",
+          "link": "https://www.mk.co.kr/news/world/12241958",
+          "published": "2026-12-24T09:36:51+09:00",
+          "published_dt": "2026-12-24T09:36:51+09:00",
+          "source": "매일경제 국제",
+          "source_category": "글로벌",
+          "summary": "일론 머스크가 이끄는 스페이스X가 내년 2500억달러(약 334조5000억원)어치의 엔비디아 칩을 구매할 것으로 전망된다고 미 일간 뉴욕타임스(NYT)가 23일(현지시간) 보도했다..",
+          "title": "엔비디아 최대 고객 된 ‘이 회사’…내년 AI 칩만 334조원어치 쓸어 담는다"
+        },
+        {
+          "id": "https://www.mk.co.kr/news/economy/12242570",
+          "link": "https://www.mk.co.kr/news/economy/12242570",
+          "published": "2026-12-24T17:49:11+09:00",
+          "published_dt": "2026-12-24T17:49:11+09:00",
+          "source": "매일경제 경제",
+          "source_category": "경제",
+          "summary": "반도체 호황에 한국이 올해 1인당 국민소득 4만달러를 넘어설 것으로 예상되지만 체감 경기는 좀처럼 나아지지 않고 있다. 거시경제의 가파른 성장세와 달리 고용과 소득, 소비심리 등 ..",
+          "title": "국민소득 4만불 눈앞인데 소비심리는 8개월來 최저"
+        },
+        {
+          "id": "https://www.mk.co.kr/news/stock/12241966",
+          "link": "https://www.mk.co.kr/news/stock/12241966",
+          "published": "2026-12-24T09:47:18+09:00",
+          "published_dt": "2026-12-24T09:47:18+09:00",
+          "source": "매일경제 증권",
+          "source_category": "증시",
+          "summary": "코스피가 24일 전 거래일보다 1% 넘게 오르며 출발했다. 장 초반 상승폭이 1% 아래로 줄어든 가운데 삼성전자와 SK하이닉스는 나란히 1%대 강세를 보였다. 이날 오전 9시 8분..",
+          "title": "美 반도체주 반등에 코스피, 5300선 목전…삼전닉스 동반 상승"
+        },
+        {
+          "id": "https://www.mk.co.kr/news/stock/12243168",
+          "link": "https://www.mk.co.kr/news/stock/12243168",
+          "published": "2026-12-26T13:59:03+09:00",
+          "published_dt": "2026-12-26T13:59:03+09:00",
+          "source": "매일경제 증권",
+          "source_category": "증시",
+          "summary": "코리아 디스카운트 여파 보통주만 보면 이미 역전 하이닉스도 ADR대로면 시총 1200조 이미 돌파삼성전자와 마이크론이 시가총액 경쟁을 벌이고 있다. 영업이익은 삼성전자가 2배가량 ..",
+          "title": "삼성전자 절반밖에 못 버는데 시총은 ‘맞짱’…도대체 뭐지? 마이크론"
+        }
+      ],
+      "name": "반도체",
+      "stocks": [
+        {
+          "code": "005930",
+          "market": "KOSPI",
+          "name": "삼성전자",
+          "note": "메모리·파운드리, 테일러 공장 양산"
+        },
+        {
+          "code": "000660",
+          "market": "KOSPI",
+          "name": "SK하이닉스",
+          "note": "HBM 글로벌 1위, 엔비디아 공급"
+        },
+        {
+          "code": "042700",
+          "market": "KOSPI",
+          "name": "한미반도체",
+          "note": "HBM TC본더 글로벌 1위"
+        },
+        {
+          "code": "039030",
+          "market": "KOSDAQ",
+          "name": "이오테크닉스",
+          "note": "레이저 어닐링 장비"
+        },
+        {
+          "code": "403870",
+          "market": "KOSDAQ",
+          "name": "HPSP",
+          "note": "고압 수소 어닐링 독점"
+        },
+        {
+          "code": "058470",
+          "market": "KOSDAQ",
+          "name": "리노공업",
+          "note": "반도체 테스트 소켓"
+        }
+      ]
+    },
+    {
+      "count": 15,
+      "description": "미국 AI·빅테크 CAPEX와 한국 인프라 수혜주",
+      "icon": "◎",
+      "items": [
+        {
+          "id": "https://www.mk.co.kr/news/world/12243173",
+          "link": "https://www.mk.co.kr/news/world/12243173",
+          "published": "2026-12-26T14:13:47+09:00",
+          "published_dt": "2026-12-26T14:13:47+09:00",
+          "source": "매일경제 국제",
+          "source_category": "글로벌",
+          "summary": "연말 쇼핑 매출 18.6% 반품 전망 100弗짜리 옷에 처리비만 15弗 美 유통업체 절반 임시직 채용 상품 대신 돌멩이 보내는 수법에 AI로 옷감·지퍼 소재까지 대조크리스마스 선물..",
+          "title": "전 세계서 가장 떠들썩한 美 성탄절…파티 후 시작되는 ‘반품전쟁’"
+        },
+        {
+          "id": "https://www.mk.co.kr/news/world/12242778",
+          "link": "https://www.mk.co.kr/news/world/12242778",
+          "published": "2026-12-25T13:10:12+09:00",
+          "published_dt": "2026-12-25T13:10:12+09:00",
+          "source": "매일경제 국제",
+          "source_category": "글로벌",
+          "summary": "내달부터 1만 대만달러 현금 지급세계적인 인공지능(AI) 산업 호황으로 세수가 늘어난 대만이 1인당 1만 대만달러(약 40만원)의 현금을 다음 달부터 지급한다. 지난 24일 자유시..",
+          "title": "“전 국민에 40만원씩 쏩니다”…AI 호황에 국민 지갑 두둑해진 대만"
+        },
+        {
+          "id": "https://www.yna.co.kr/view/AKR20261225018100075",
+          "link": "https://www.yna.co.kr/view/AKR20261225018100075",
+          "published": "2026-12-25T09:08:14+09:00",
+          "published_dt": "2026-12-25T09:08:14+09:00",
+          "source": "연합뉴스 국제",
+          "source_category": "글로벌",
+          "summary": "(로스앤젤레스=연합뉴스) 김경윤 특파원 = 샘 올트먼 오픈AI 최고경영자(CEO)를 신랄하게 묘사한 영화 '아티피셜'을 두고 제작사 아마존이 이...",
+          "title": "\"아마존 CEO, 직접 오픈AI 비판 영화 '아티피셜' 배급포기 지시\""
+        },
+        {
+          "id": "https://www.yna.co.kr/view/AKR20261224170100004",
+          "link": "https://www.yna.co.kr/view/AKR20261224170100004",
+          "published": "2026-12-24T20:12:36+09:00",
+          "published_dt": "2026-12-24T20:12:36+09:00",
+          "source": "연합뉴스 산업",
+          "source_category": "산업",
+          "summary": "(서울=연합뉴스) 양수연 기자 = 올해 관세사 자격시험 수석 합격자가 인공지능(AI)을 활용해 부정행위를 했다는 의혹에 대해 경찰이 수사에 나섰...",
+          "title": "경찰, 올해 관세사 시험 수석 합격자 'AI 부정행위' 의혹 수사"
+        },
+        {
+          "id": "https://www.mk.co.kr/news/society/12243206",
+          "link": "https://www.mk.co.kr/news/society/12243206",
+          "published": "2026-12-26T16:30:33+09:00",
+          "published_dt": "2026-12-26T16:30:33+09:00",
+          "source": "매일경제 국제",
+          "source_category": "글로벌",
+          "summary": "북한 해커들이 최근 미국의 인공지능(AI) 서비스를 동원해 특정인의 얼굴로 위장한 뒤 개인 신상정보와 기업 기밀을 빼내고 거액의 가상화폐를 탈취해온 것으로 전해졌다. 월스트리트저널..",
+          "title": "분명 아는 얼굴이었는데…5360억원 넘게 털어간 北 해커들의 수법"
+        }
+      ],
+      "name": "AI·빅테크",
+      "stocks": [
+        {
+          "code": "000660",
+          "market": "KOSPI",
+          "name": "SK하이닉스",
+          "note": "AI 서버 HBM 수요 직결"
+        },
+        {
+          "code": "035420",
+          "market": "KOSPI",
+          "name": "네이버",
+          "note": "하이퍼클로바X, 소버린 AI"
+        },
+        {
+          "code": "012510",
+          "market": "KOSPI",
+          "name": "더존비즈온",
+          "note": "기업용 AI SaaS"
+        },
+        {
+          "code": "041020",
+          "market": "KOSDAQ",
+          "name": "폴라리스오피스",
+          "note": "AI 오피스 소프트웨어"
+        },
+        {
+          "code": "093320",
+          "market": "KOSDAQ",
+          "name": "케이아이엔엑스",
+          "note": "데이터센터·인터넷 인프라"
+        }
+      ]
+    },
+    {
+      "count": 8,
+      "description": "미국 국방·우주 정책과 K-방산 수출",
+      "icon": "✦",
+      "items": [
+        {
+          "id": "https://www.mk.co.kr/news/stock/12242960",
+          "link": "https://www.mk.co.kr/news/stock/12242960",
+          "published": "2026-12-25T17:09:13+09:00",
+          "published_dt": "2026-12-25T17:09:13+09:00",
+          "source": "매일경제 증권",
+          "source_category": "증시",
+          "summary": "나스닥100지수 편입 이후 급락했던 앤트로픽이 2거래일간 14% 가까이 급등하며 세계 시가총액 6위 스페이스X의 뒤를 바짝 따라붙었다. 24일(현지시간) 앤트로픽은 전 거래일보다 ..",
+          "title": "앤트로픽, 스페이스X 시총 턱밑 추격"
+        },
+        {
+          "id": "https://www.mk.co.kr/news/world/12243013",
+          "link": "https://www.mk.co.kr/news/world/12243013",
+          "published": "2026-12-25T17:30:34+09:00",
+          "published_dt": "2026-12-25T17:30:34+09:00",
+          "source": "매일경제 국제",
+          "source_category": "글로벌",
+          "summary": "튀르키예가 러시아제 S-400 미사일 방어시스템(사진)을 도입한 지 7년 만에 처분하고 미국산 F-35 스텔스 전투기 구매에 속도를 낸다. 러시아제 무기 도입을 둘러싸고 갈등을 빚..",
+          "title": "튀르키예, 美 F-35 도입 속도 … 러 방공망 7년만에 처분 임박"
+        },
+        {
+          "id": "https://www.yna.co.kr/view/AKR20261225030900704",
+          "link": "https://www.yna.co.kr/view/AKR20261225030900704",
+          "published": "2026-12-25T12:19:34+09:00",
+          "published_dt": "2026-12-25T12:19:34+09:00",
+          "source": "연합뉴스 국제",
+          "source_category": "글로벌",
+          "summary": "(서울=연합뉴스) 러시아와 국경을 맞댄 북대서양조약기구(NATO·나토) 회원국 에스토니아가 한화에어로스페이스의 K9 자주포 60문 인수를 최종 ...",
+          "title": "[영상] 에스토니아, K9 자주포 60문 확보…\"포병 전력 강화\""
+        },
+        {
+          "id": "https://www.yna.co.kr/view/AKR20261225005300009",
+          "link": "https://www.yna.co.kr/view/AKR20261225005300009",
+          "published": "2026-12-25T05:19:45+09:00",
+          "published_dt": "2026-12-25T05:19:45+09:00",
+          "source": "연합뉴스 국제",
+          "source_category": "글로벌",
+          "summary": "(서울=연합뉴스) 정주호 기자 = 앤트로픽이 나스닥100 지수 편입 직후의 급락을 딛고 상장후 최고가를 기록하며 스페이스X의 시가총액을 바짝 뒤...",
+          "title": "앤트로픽 상장후 최고가…스페이스X 시총 턱밑 추격"
+        },
+        {
+          "id": "https://www.yna.co.kr/view/AKR20261225036100704",
+          "link": "https://www.yna.co.kr/view/AKR20261225036100704",
+          "published": "2026-12-25T14:06:00+09:00",
+          "published_dt": "2026-12-25T14:06:00+09:00",
+          "source": "연합뉴스 국제",
+          "source_category": "글로벌",
+          "summary": "(서울=연합뉴스) 러시아와 국경을 맞댄 북대서양조약기구(NATO·나토) 회원국 에스토니아가 한화에어로스페이스의 K9 자주포 60문 인수를 최종 ...",
+          "title": "[쇼츠] 에스토니아, K9 자주포 마지막 물량 36문 인수"
+        }
+      ],
+      "name": "방산·우주",
+      "stocks": [
+        {
+          "code": "012450",
+          "market": "KOSPI",
+          "name": "한화에어로스페이스",
+          "note": "K9·우주발사체"
+        },
+        {
+          "code": "064350",
+          "market": "KOSPI",
+          "name": "현대로템",
+          "note": "K2 전차 수출"
+        },
+        {
+          "code": "079550",
+          "market": "KOSPI",
+          "name": "LIG넥스원",
+          "note": "유도무기, 美 수출 추진"
+        },
+        {
+          "code": "047810",
+          "market": "KOSPI",
+          "name": "한국항공우주",
+          "note": "FA-50·KF-21"
+        },
+        {
+          "code": "099320",
+          "market": "KOSDAQ",
+          "name": "쎄트렉아이",
+          "note": "위성 시스템"
+        }
+      ]
+    },
+    {
+      "count": 2,
+      "description": "미국 FDA·약가 정책과 한국 바이오 기업",
+      "icon": "✚",
+      "items": [
+        {
+          "id": "https://www.mk.co.kr/news/it/12242612",
+          "link": "https://www.mk.co.kr/news/it/12242612",
+          "published": "2026-12-24T19:30:46+09:00",
+          "published_dt": "2026-12-24T19:30:46+09:00",
+          "source": "매일경제 증권",
+          "source_category": "증시",
+          "summary": "美 바이오시밀러 규제완화 훈풍 최근 일주일간 주가 16% 급등 시총 10조원대 복귀, 순위 껑충 제약· 바이오株 부진속 돋보여미국 의회가 바이오시밀러(바이오의약품 복제약)의 개발과..",
+          "title": "“K바이오? 제가 잘한겁니다만”…삼성에피스 나홀로 급등한 이유"
+        },
+        {
+          "id": "https://www.mk.co.kr/news/stock/12242488",
+          "link": "https://www.mk.co.kr/news/stock/12242488",
+          "published": "2026-12-24T17:35:11+09:00",
+          "published_dt": "2026-12-24T17:35:11+09:00",
+          "source": "매일경제 증권",
+          "source_category": "증시",
+          "summary": "미국 의회가 바이오시밀러(바이오의약품 복제약)의 개발과 판매 규제를 완화하는 법안을 통과시키면서 삼성에피스홀딩스 주가가 지난 일주일 새 16% 올랐다. 덕분에 삼성에피스홀딩스는 시..",
+          "title": "美 규제 완화 … 훈풍 올라탄 삼성에피스"
+        }
+      ],
+      "name": "바이오·헬스케어",
+      "stocks": [
+        {
+          "code": "207940",
+          "market": "KOSPI",
+          "name": "삼성바이오로직스",
+          "note": "CDMO 글로벌 1위"
+        },
+        {
+          "code": "068270",
+          "market": "KOSPI",
+          "name": "셀트리온",
+          "note": "바이오시밀러 미국 판매"
+        },
+        {
+          "code": "326030",
+          "market": "KOSPI",
+          "name": "SK바이오팜",
+          "note": "美 직판 뇌전증 신약"
+        },
+        {
+          "code": "000100",
+          "market": "KOSPI",
+          "name": "유한양행",
+          "note": "렉라자 미국 승인"
+        },
+        {
+          "code": "196170",
+          "market": "KOSDAQ",
+          "name": "알테오젠",
+          "note": "SC제형 변환 플랫폼"
+        }
+      ]
+    },
+    {
+      "count": 2,
+      "description": "미국 무역·관세 정책과 한국 수출 산업 전반",
+      "icon": "⚖",
+      "items": [
+        {
+          "id": "https://www.yna.co.kr/view/AKR20261224048700030",
+          "link": "https://www.yna.co.kr/view/AKR20261224048700030",
+          "published": "2026-12-26T07:00:03+09:00",
+          "published_dt": "2026-12-26T07:00:03+09:00",
+          "source": "연합뉴스 경제",
+          "source_category": "경제",
+          "summary": "▲ 신성통상의 제조·유통 일괄형(SPA) 브랜드 탑텐은 자체 개발한 기능성 충전재를 적용한 '에어테크 볼륨 파카'를 앞세워 한겨울 방한 의류 수...",
+          "title": "[금주핫템] 탑텐 '에어테크 볼륨파카'·레고 '테크닉 페라리 F80 자동차'"
+        },
+        {
+          "id": "https://www.yna.co.kr/view/AKR20261225038051002",
+          "link": "https://www.yna.co.kr/view/AKR20261225038051002",
+          "published": "2026-12-25T14:54:05+09:00",
+          "published_dt": "2026-12-25T14:54:05+09:00",
+          "source": "연합뉴스 경제",
+          "source_category": "경제",
+          "summary": "",
+          "title": "관세청 여행자 세관신고 웹 해킹…86만명 개인정보 유출 추정"
+        }
+      ],
+      "name": "무역·관세",
+      "stocks": [
+        {
+          "code": "005930",
+          "market": "KOSPI",
+          "name": "삼성전자",
+          "note": "반도체 대미 수출 최대"
+        },
+        {
+          "code": "005380",
+          "market": "KOSPI",
+          "name": "현대차",
+          "note": "자동차 관세 직접 영향"
+        },
+        {
+          "code": "005490",
+          "market": "KOSPI",
+          "name": "포스코홀딩스",
+          "note": "철강 232조 관세"
+        },
+        {
+          "code": "066570",
+          "market": "KOSPI",
+          "name": "LG전자",
+          "note": "가전 대미 수출·현지 생산"
+        },
+        {
+          "code": "161390",
+          "market": "KOSPI",
+          "name": "한국타이어앤테크놀로지",
+          "note": "타이어 관세 이슈"
+        }
+      ]
+    },
+    {
+      "count": 1,
+      "description": "미국 자동차·배터리 정책과 한국 모빌리티 밸류체인",
+      "icon": "▥",
+      "items": [
+        {
+          "id": "https://www.yna.co.kr/view/AKR20261226011200075",
+          "link": "https://www.yna.co.kr/view/AKR20261226011200075",
+          "published": "2026-12-26T07:56:23+09:00",
+          "published_dt": "2026-12-26T07:56:23+09:00",
+          "source": "연합뉴스 국제",
+          "source_category": "글로벌",
+          "summary": "(로스앤젤레스=연합뉴스) 김경윤 특파원 = 테슬라의 2인승 자율주행 로보택시 사이버캡이 개인 구매자에게 처음 전달됐다.",
+          "title": "테슬라 사이버캡, 개인 소유주에 첫 인도…무인으로 충전소까지"
+        }
+      ],
+      "name": "자동차·2차전지",
+      "stocks": [
+        {
+          "code": "005380",
+          "market": "KOSPI",
+          "name": "현대차",
+          "note": "조지아 메타플랜트 가동"
+        },
+        {
+          "code": "000270",
+          "market": "KOSPI",
+          "name": "기아",
+          "note": "미국 현지 생산 확대"
+        },
+        {
+          "code": "012330",
+          "market": "KOSPI",
+          "name": "현대모비스",
+          "note": "부품 현지화"
+        },
+        {
+          "code": "373220",
+          "market": "KOSPI",
+          "name": "LG에너지솔루션",
+          "note": "IRA 보조금 최대 수혜"
+        },
+        {
+          "code": "006400",
+          "market": "KOSPI",
+          "name": "삼성SDI",
+          "note": "미국 합작공장 확대"
+        },
+        {
+          "code": "247540",
+          "market": "KOSDAQ",
+          "name": "에코프로비엠",
+          "note": "양극재 북미 공급망"
+        }
+      ]
+    },
+    {
+      "count": 1,
+      "description": "한미 조선 협력과 미국 해양 정책",
+      "icon": "▦",
+      "items": [
+        {
+          "id": "https://www.yna.co.kr/view/AKR20261226047500009",
+          "link": "https://www.yna.co.kr/view/AKR20261226047500009",
+          "published": "2026-12-26T19:03:06+09:00",
+          "published_dt": "2026-12-26T19:03:06+09:00",
+          "source": "연합뉴스 국제",
+          "source_category": "글로벌",
+          "summary": "(서울=연합뉴스) 김아람 기자 = 미국의 쿠바 군사 공격 가능성을 둘러싸고 긴장이 고조되는 가운데 쿠바 앞바다에서 헬기를 탑재한 미 해군 군함이...",
+          "title": "헬기 탑재 美군함, 쿠바 앞바다 접근…군사공격 우려 고조"
+        }
+      ],
+      "name": "조선·해운",
+      "stocks": [
+        {
+          "code": "329180",
+          "market": "KOSPI",
+          "name": "HD현대중공업",
+          "note": "美 함정 MRO·MASGA 핵심"
+        },
+        {
+          "code": "042660",
+          "market": "KOSPI",
+          "name": "한화오션",
+          "note": "필리 조선소 인수, 美 현지"
+        },
+        {
+          "code": "010140",
+          "market": "KOSPI",
+          "name": "삼성중공업",
+          "note": "LNG선 수주 강세"
+        },
+        {
+          "code": "009540",
+          "market": "KOSPI",
+          "name": "HD한국조선해양",
+          "note": "조선 지주회사"
+        },
+        {
+          "code": "011200",
+          "market": "KOSPI",
+          "name": "HMM",
+          "note": "미주 노선 컨테이너 운임"
+        }
+      ]
+    }
+  ],
+  "total_count": 122,
+  "uncategorized": [
+    {
+      "id": "https://www.mk.co.kr/news/world/12243219",
+      "link": "https://www.mk.co.kr/news/world/12243219",
+      "published": "2026-12-26T17:35:28+09:00",
+      "published_dt": "2026-12-26T17:35:28+09:00",
+      "source": "매일경제 국제",
+      "source_category": "글로벌",
+      "summary": "할리우드 배우 브래드 피트(63)가 자녀들과 소원해진 관계로 힘든 연말을 보내고 있는 것으로 전해졌다. 25일(현지시간) 미국 연예 매체 페이지식스는 피트가 전처 안젤리나 졸리와의..",
+      "title": "자녀 4명 아버지 성 뗐다…브래드 피트, 씁쓸한 연말"
+    },
+    {
+      "id": "https://www.mk.co.kr/news/world/12243211",
+      "link": "https://www.mk.co.kr/news/world/12243211",
+      "published": "2026-12-26T16:51:41+09:00",
+      "published_dt": "2026-12-26T16:51:41+09:00",
+      "source": "매일경제 국제",
+      "source_category": "글로벌",
+      "summary": "고물가와 음주 기피 현상 심화에 이자카야, 팬데믹 전보다 연매출 30% ‘뚝’ 반복되는 성희롱 문제도 한 원인 전문가 “전세계적 현상…일본 더 심해”일본 기업 문화의 근간이자 일본..",
+      "title": "코로나 이후 매장 40%가 문 닫았다는 ‘이곳’…쇠퇴하는 일본의 밤 문화"
+    },
+    {
+      "id": "https://www.mk.co.kr/news/society/12243162",
+      "link": "https://www.mk.co.kr/news/society/12243162",
+      "published": "2026-12-26T13:22:42+09:00",
+      "published_dt": "2026-12-26T13:22:42+09:00",
+      "source": "매일경제 국제",
+      "source_category": "글로벌",
+      "summary": "트럼프 기밀 해제 지시 ‘15초 영상’ 일반 공개 미군 적외선 센서에 꼭짓점 6개 별 모양 포착지난해 1월 한반도 서해상에서 포착된 ‘꼭짓점 6개 별 모양’의 미확인 이상현상(U..",
+      "title": "“설명 못할 현상들”…서해 ‘별 모양’ UFO 본 美 국방부 의견 보니"
+    },
+    {
+      "id": "https://www.yna.co.kr/view/AKR20261226016600002",
+      "link": "https://www.yna.co.kr/view/AKR20261226016600002",
+      "published": "2026-12-26T08:54:16+09:00",
+      "published_dt": "2026-12-26T08:54:16+09:00",
+      "source": "연합뉴스 경제",
+      "source_category": "경제",
+      "summary": "(서울=연합뉴스) 이세원 배영경 이도흔 기자 = 다음 주(12월 28일∼1월 1일)에는 한국 경제의 흐름을 나타내는 지난달 생산, 소비, 투자 ...",
+      "title": "[다음주 경제] 생산·소비·투자 반등할까…올해 물가도 공개"
+    },
+    {
+      "id": "https://www.mk.co.kr/news/business/12243107",
+      "link": "https://www.mk.co.kr/news/business/12243107",
+      "published": "2026-12-26T08:50:35+09:00",
+      "published_dt": "2026-12-26T08:50:35+09:00",
+      "source": "매일경제 국제",
+      "source_category": "글로벌",
+      "summary": "미국 본사 둔 한국계 스타트업 55개사 중 77.8% “큰 시장이 매력” 인재 확보, 기업·기술·연구기관 연결은 과제미국에 본사를 두는 한국계 스타트업이 늘고 있다. 한국 대신 미..",
+      "title": "“한국 내수시장은 작아”…피클 같은 K스타트업 200곳 미국서 둥지"
+    }
+  ]
+}
