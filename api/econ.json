@@ -1,0 +1,844 @@
+{
+  "generated_at": "2027-01-03T01:47:50.450101+09:00",
+  "macro_topics": [
+    {
+      "count": 22,
+      "description": "국제 유가·원자재 흐름과 한국 물가·무역수지 영향",
+      "icon": "◐",
+      "items": [
+        {
+          "id": "https://www.yna.co.kr/view/AKR20270102036000009",
+          "link": "https://www.yna.co.kr/view/AKR20270102036000009",
+          "published": "2027-01-02T11:20:14+09:00",
+          "published_dt": "2027-01-02T11:20:14+09:00",
+          "source": "연합뉴스 국제",
+          "source_category": "글로벌",
+          "summary": "(서울=연합뉴스) 장재은 기자 = 미국과 이스라엘이 1일(현지시간) 이란을 다시 타격함에 따라 국제유가가 다시 가파르게 치솟을 수 있다는 우려가...",
+          "title": "[美 이란공격 재개] 유가 재급등 우려…브렌트유 100달러 재돌파하나"
+        },
+        {
+          "id": "https://www.mk.co.kr/news/economy/12247957",
+          "link": "https://www.mk.co.kr/news/economy/12247957",
+          "published": "2027-01-02T09:42:42+09:00",
+          "published_dt": "2027-01-02T09:42:42+09:00",
+          "source": "매일경제 증권",
+          "source_category": "증시",
+          "summary": "트럼프 “현대전서 유례 드문 규모”…브렌트유 90달러 이번에도 휴일 전쟁 후 유가 급등·주가 급락 우려 커져미국과 이스라엘이 1일(현지시간) 이란에 대한 대규모 공습을 재개하면서..",
+          "title": "미, 이란 대규모 공습 재개 … 유가 월요일 급등 주가 급락 예고"
+        },
+        {
+          "id": "https://www.yna.co.kr/view/AKR20270102058251003",
+          "link": "https://www.yna.co.kr/view/AKR20270102058251003",
+          "published": "2027-01-02T16:24:17+09:00",
+          "published_dt": "2027-01-02T16:24:17+09:00",
+          "source": "연합뉴스 국제",
+          "source_category": "글로벌",
+          "summary": "(세종=연합뉴스) 김동호 기자 = 산업통상부는 2일 '자원 수급상황 점검회의'를 긴급 개최하고 미국과 이스라엘의 이란 공습 재개가 국내 원유, ...",
+          "title": "[美 이란공격 재개] 정부 \"국제유가 급등시 휘발유 최고가격제 재도입\""
+        },
+        {
+          "id": "https://www.mk.co.kr/news/world/12247990",
+          "link": "https://www.mk.co.kr/news/world/12247990",
+          "published": "2027-01-02T13:56:26+09:00",
+          "published_dt": "2027-01-02T13:56:26+09:00",
+          "source": "매일경제 국제",
+          "source_category": "글로벌",
+          "summary": "미국과 이스라엘이 이란에 대한 군사작전을 재개하면서 국제유가가 다시 급등할 수 있다는 우려가 커지고 있다. 특히 주요 원유 수송로인 호르무즈 해협의 통항 차질이 현실화할 경우 유가..",
+          "title": "이란 재타격에 국제유가 들썩…브렌트유 100달러 돌파하나"
+        },
+        {
+          "id": "https://www.yna.co.kr/view/AKR20261231135451003",
+          "link": "https://www.yna.co.kr/view/AKR20261231135451003",
+          "published": "2026-12-31T18:47:43+09:00",
+          "published_dt": "2026-12-31T18:47:43+09:00",
+          "source": "연합뉴스 경제",
+          "source_category": "경제",
+          "summary": "(세종=연합뉴스) 김동호 장보인 기자 = 정부는 최근 국제유가 안정 흐름을 고려해 그간 휘발유에 적용해온 최고가격을 내년 1월1일부로 해제하기로...",
+          "title": "휘발유 최고가격제 1월 1일부로 해제…가격 더 내려갈 듯(종합)"
+        }
+      ],
+      "kr_comment": "유가 상승은 원유 전량을 수입하는 한국의 무역수지와 물가에 직접 타격을 줍니다. 정유·항공·해운 등 유가 민감 업종의 실적 변동성도 커집니다.",
+      "name": "유가·원자재"
+    },
+    {
+      "count": 6,
+      "description": "연준 통화정책 방향과 한국 금리·환율 파급",
+      "icon": "▤",
+      "items": [
+        {
+          "id": "https://www.yna.co.kr/view/AKR20261231142000002",
+          "link": "https://www.yna.co.kr/view/AKR20261231142000002",
+          "published": "2027-01-01T06:01:02+09:00",
+          "published_dt": "2027-01-01T06:01:02+09:00",
+          "source": "연합뉴스 경제",
+          "source_category": "경제",
+          "summary": "(서울=연합뉴스) 한지훈 채새롬 이도흔 기자 = 국내 5대 금융지주 회장 중 4명은 한국은행이 올해 기준금리를 한두 차례 더 올릴 것으로 내...",
+          "title": "[5대 금융회장 전망] ② \"금리 1∼2차례 더 오를듯…환율 1,300원대\""
+        },
+        {
+          "id": "CBMidkFVX3lxTE5VeElxN0ZBbWMzOWk3LXVISjltZmh2U2ItSXpUY1R3T0ZBT0J5UkZsd1cxT3gzUG5Ed0hYNVlCUlJ0MVpucHNqSk5ObEN3VnBCV1J3akZsMjMxdXA4bnh2NVZYdUJQNGVFMXEzSXVBRXQzbEFmTnc",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VeElxN0ZBbWMzOWk3LXVISjltZmh2U2ItSXpUY1R3T0ZBT0J5UkZsd1cxT3gzUG5Ed0hYNVlCUlJ0MVpucHNqSk5ObEN3VnBCV1J3akZsMjMxdXA4bnh2NVZYdUJQNGVFMXEzSXVBRXQzbEFmTnc?oc=5",
+          "published": "2026-12-31T23:25:00+00:00",
+          "published_dt": "2026-12-31T23:25:00+00:00",
+          "source": "Google News - US Economy",
+          "source_category": "글로벌",
+          "summary": "South Korea's KOSPI Seen Swinging Between 4,300 and 9,000 This Year; Chip Earnings Durability and Fed Rate Path Set the Direction BigGo Finance",
+          "title": "South Korea's KOSPI Seen Swinging Between 4,300 and 9,000 This Year; Chip Earnings Durability and Fed Rate Path Set the Direction - BigGo Finance"
+        },
+        {
+          "id": "https://www.yna.co.kr/view/AKR20261231126100008",
+          "link": "https://www.yna.co.kr/view/AKR20261231126100008",
+          "published": "2026-12-31T16:06:16+09:00",
+          "published_dt": "2026-12-31T16:06:16+09:00",
+          "source": "연합뉴스 경제",
+          "source_category": "경제",
+          "summary": "(서울=연합뉴스) 코스닥 상장사 미코[059090]는 산업용보일러 및 스크러버제작판매 종속회사 현대중공업파워시스템의 주식 12만2천400주를 약...",
+          "title": "미코 \"종속회사 현대중공업파워시스템 주식 453억원에 추가취득\""
+        },
+        {
+          "id": "CBMirwFBVV95cUxORkF4c1FmY1k5Nk85aDlWeU5taF82cTJYTzNEQnhoUVNYWldjV0RPOHZBSGhNRVdnSUs5Y3pQejNjRUFHdGxuQW05RUpxdHpFOFdIUnBvazhDQncwVVhKMWFCV0FDZlBsaWQzbi1hNkhMODRGWC1vV0pmQ1hDSGxOTkE0bmRnZlIwZzFKeS1FYUkxS0ZTdjFmTnBBUFRyNDN2XzQ5UkZPbEU2UTVlSjQ00gG0AUFVX3lxTE5IZDNxRUNOaVI3dk1qaXozMjB1VVUyRTVwNVRydmRScWJQbENjN1J6SGx6alhhZlNJdTlfUXRoQl9aNXh1V2daTjBackNqTUZxOFNsSVF6X0xBN1J1Si1QdTBoeF9lNGI0V1NKSmZoMkhFZ3VMVlBPemN6V2djSWYwY1lrdGNJVWMtLUdWeXFHY1dIbFlsMHU5X21BQWhybDN5RmN6dUFwSklKbW5vb3dnZnFNaA",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORkF4c1FmY1k5Nk85aDlWeU5taF82cTJYTzNEQnhoUVNYWldjV0RPOHZBSGhNRVdnSUs5Y3pQejNjRUFHdGxuQW05RUpxdHpFOFdIUnBvazhDQncwVVhKMWFCV0FDZlBsaWQzbi1hNkhMODRGWC1vV0pmQ1hDSGxOTkE0bmRnZlIwZzFKeS1FYUkxS0ZTdjFmTnBBUFRyNDN2XzQ5UkZPbEU2UTVlSjQ00gG0AUFVX3lxTE5IZDNxRUNOaVI3dk1qaXozMjB1VVUyRTVwNVRydmRScWJQbENjN1J6SGx6alhhZlNJdTlfUXRoQl9aNXh1V2daTjBackNqTUZxOFNsSVF6X0xBN1J1Si1QdTBoeF9lNGI0V1NKSmZoMkhFZ3VMVlBPemN6V2djSWYwY1lrdGNJVWMtLUdWeXFHY1dIbFlsMHU5X21BQWhybDN5RmN6dUFwSklKbW5vb3dnZnFNaA?oc=5",
+          "published": "2026-12-31T17:49:00+00:00",
+          "published_dt": "2026-12-31T17:49:00+00:00",
+          "source": "Google News - US Economy",
+          "source_category": "글로벌",
+          "summary": "Fed rate hike fears drag gold towards worst annual loss since 2013 The Korea Times",
+          "title": "Fed rate hike fears drag gold towards worst annual loss since 2013 - The Korea Times"
+        },
+        {
+          "id": "CBMirAFBVV95cUxPVFN2WnAtX2tHZ1RSN055OHBIMklNYTk4R0FGWE13SlF5ODQzUktwOWJ2NG1NWFAxS05wU0w1cklqeHRjOWVSdGk4a2phc2FZdWZFNDBEczZQLU1VSTJXYzNsN2thbzBOVHp2bFk3VEkySm5zUmVlSTRwVWc3d3llM0RYV2pVcWk3YUltbmQ1b3lvcW1sRU1RTkJ2enkxd0wxd3d0MzZ2cmpoUUV50gGyAUFVX3lxTE9mUFZkS09heV91Ni1zY0M2ZExtSUNZb01QWVZ0d0tmd2twbnlxYmltZmJNX1lZTVc4TXZpTmVxc2hWeGFSMzRrNE5BSDVIdkNGbjZFcGg5eFNjWFdWU0xHVXRZbklVT2FwMDFLU0wyckxJTWFlSzBrcExEOEI0SEF3OEdCQmtHWWlCQUpHT3F5SGt4X1JyVzhheENKaXlieDRmRkMyb1JPbHFNVFV3SHhoNUE",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVFN2WnAtX2tHZ1RSN055OHBIMklNYTk4R0FGWE13SlF5ODQzUktwOWJ2NG1NWFAxS05wU0w1cklqeHRjOWVSdGk4a2phc2FZdWZFNDBEczZQLU1VSTJXYzNsN2thbzBOVHp2bFk3VEkySm5zUmVlSTRwVWc3d3llM0RYV2pVcWk3YUltbmQ1b3lvcW1sRU1RTkJ2enkxd0wxd3d0MzZ2cmpoUUV50gGyAUFVX3lxTE9mUFZkS09heV91Ni1zY0M2ZExtSUNZb01QWVZ0d0tmd2twbnlxYmltZmJNX1lZTVc4TXZpTmVxc2hWeGFSMzRrNE5BSDVIdkNGbjZFcGg5eFNjWFdWU0xHVXRZbklVT2FwMDFLU0wyckxJTWFlSzBrcExEOEI0SEF3OEdCQmtHWWlCQUpHT3F5SGt4X1JyVzhheENKaXlieDRmRkMyb1JPbHFNVFV3SHhoNUE?oc=5",
+          "published": "2026-12-30T19:15:00+00:00",
+          "published_dt": "2026-12-30T19:15:00+00:00",
+          "source": "Google News - US Economy",
+          "source_category": "글로벌",
+          "summary": "Fed minutes signal more rate hikes, heightened inflation concerns The Korea Times",
+          "title": "Fed minutes signal more rate hikes, heightened inflation concerns - The Korea Times"
+        }
+      ],
+      "kr_comment": "미국 기준금리가 한국보다 높은 상태가 이어지면 원·달러 환율 상승 압력이 커지고, 외국인 자금 이탈 가능성이 코스피에 부담으로 작용할 수 있습니다. 한국은행도 미국과의 금리차를 고려해 인하를 자제하는 경향이 있습니다.",
+      "name": "통화정책·금리"
+    },
+    {
+      "count": 4,
+      "description": "미국 물가 지표와 금리 경로에 대한 시사점",
+      "icon": "◈",
+      "items": [
+        {
+          "id": "https://www.mk.co.kr/news/economy/12247184",
+          "link": "https://www.mk.co.kr/news/economy/12247184",
+          "published": "2026-12-31T17:08:53+09:00",
+          "published_dt": "2026-12-31T17:08:53+09:00",
+          "source": "매일경제 경제",
+          "source_category": "경제",
+          "summary": "2026년 소비자물가가 3년 만에 가장 큰 폭으로 올랐다. 중동 전쟁에 기름 값이, 인공지능(AI) 열풍에 컴퓨터 가격이 치솟았다. 연말 들어 유류비 상승세는 한풀 꺾였지만 이번엔..",
+          "title": "작년 물가상승률 2.7% … 3년 만에 최대폭 상승"
+        },
+        {
+          "id": "CBMiiAFBVV95cUxPQ1NaZGNqYkhYbjVmMVR2OFBJRVgwLXdRRzlqa1pJT3JHdlVuWWFnUlNObU1QVzRhTzd0OWhTemxsMWFEUzh3OGdqQXRKdmp2Nk1vQmk4NDJKbzVMaWNHbEZqZ3hxb2cta3pCbHhPWExPM1NDd3Jzb3g3ZE5WcGZvRko0dUhyYllq",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ1NaZGNqYkhYbjVmMVR2OFBJRVgwLXdRRzlqa1pJT3JHdlVuWWFnUlNObU1QVzRhTzd0OWhTemxsMWFEUzh3OGdqQXRKdmp2Nk1vQmk4NDJKbzVMaWNHbEZqZ3hxb2cta3pCbHhPWExPM1NDd3Jzb3g3ZE5WcGZvRko0dUhyYllq?oc=5",
+          "published": "2026-12-31T12:00:00+00:00",
+          "published_dt": "2026-12-31T12:00:00+00:00",
+          "source": "Google News - US Economy",
+          "source_category": "글로벌",
+          "summary": "South Korea CPI Climbs to 2.9% in December Briefs Finance",
+          "title": "South Korea CPI Climbs to 2.9% in December - Briefs Finance"
+        },
+        {
+          "id": "CBMixwFBVV95cUxNY2hLeW5HM2dkcG44Z1Q3WWdpNjZIRVVnamZ5VXBUUHJsM3dYQTdPUlZEeFZaNlJMVEhhTjJuaWJEUksxTU9NWkF6VF9jSFU0bV9CcEZJY1FXSms5MmxRTlhCMjVDTFhpXzFnLTF0djBqN0ZOQThfUi1LX3dVaUJRbnpVSHkwZ0w5US15LTZra2RPTVBqZFJNNmo5ZXZmdFUtX2dtTjR4QWtSdVVSTW5hTWdkUzREeUZlNWNKYWlHNTlIZmhuMU5F",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNY2hLeW5HM2dkcG44Z1Q3WWdpNjZIRVVnamZ5VXBUUHJsM3dYQTdPUlZEeFZaNlJMVEhhTjJuaWJEUksxTU9NWkF6VF9jSFU0bV9CcEZJY1FXSms5MmxRTlhCMjVDTFhpXzFnLTF0djBqN0ZOQThfUi1LX3dVaUJRbnpVSHkwZ0w5US15LTZra2RPTVBqZFJNNmo5ZXZmdFUtX2dtTjR4QWtSdVVSTW5hTWdkUzREeUZlNWNKYWlHNTlIZmhuMU5F?oc=5",
+          "published": "2026-12-31T00:15:25+00:00",
+          "published_dt": "2026-12-31T00:15:25+00:00",
+          "source": "Google News - US Economy",
+          "source_category": "글로벌",
+          "summary": "S. Korea CPI inflation quickens in Dec, keeping pressure on central bank Investing.com Australia",
+          "title": "S. Korea CPI inflation quickens in Dec, keeping pressure on central bank - Investing.com Australia"
+        },
+        {
+          "id": "CBMiyAFBVV95cUxPSU05RUgtN0ZCRzV0YWFKUFVGMVhiYjdXa0dsMXJVRU1RZkpPeG83U3RPOGM0SnNRYm9mQ0JNVUM0a3lzbkg4RzlUNGNYMGlEclVvRFA4SEpXeDRmMzdBbTAyclBhUGRfU2dpQV9lMmlnVklsWDRyVGdGZGlTWFhWS3FsYzBfd1FOYnZFcmlmNkdwMkJSQUpKUEY4T3ljN1k1UGZjV29hMUFLZEpGMUh6VTNLNkRCOTJWOVdTeXl4aUJhUUw2bFZFNQ",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSU05RUgtN0ZCRzV0YWFKUFVGMVhiYjdXa0dsMXJVRU1RZkpPeG83U3RPOGM0SnNRYm9mQ0JNVUM0a3lzbkg4RzlUNGNYMGlEclVvRFA4SEpXeDRmMzdBbTAyclBhUGRfU2dpQV9lMmlnVklsWDRyVGdGZGlTWFhWS3FsYzBfd1FOYnZFcmlmNkdwMkJSQUpKUEY4T3ljN1k1UGZjV29hMUFLZEpGMUh6VTNLNkRCOTJWOVdTeXl4aUJhUUw2bFZFNQ?oc=5",
+          "published": "2026-12-31T00:10:57+00:00",
+          "published_dt": "2026-12-31T00:10:57+00:00",
+          "source": "Google News - US Economy",
+          "source_category": "글로벌",
+          "summary": "S. Korea CPI inflation quickens in Dec, keeping pressure on central bank Investing.com",
+          "title": "S. Korea CPI inflation quickens in Dec, keeping pressure on central bank - Investing.com"
+        }
+      ],
+      "kr_comment": "미국 물가가 높게 유지되면 금리 인하 시점이 지연되어 달러 강세·원화 약세로 이어질 수 있습니다. 원화 약세는 수입물가를 밀어올려 국내 물가에도 부담을 줍니다.",
+      "name": "물가·인플레이션"
+    },
+    {
+      "count": 2,
+      "description": "달러 흐름과 원화 가치·외국인 수급 영향",
+      "icon": "◑",
+      "items": [
+        {
+          "id": "https://www.mk.co.kr/news/economy/12247883",
+          "link": "https://www.mk.co.kr/news/economy/12247883",
+          "published": "2027-01-01T20:12:46+09:00",
+          "published_dt": "2027-01-01T20:12:46+09:00",
+          "source": "매일경제 경제",
+          "source_category": "경제",
+          "summary": "전문가·기관 올해 원화값 전망 상반기 1300~1350원 예상 반도체 피크아웃땐 약세 우려 한미 금리차도 원화값에 부담 엔화는 700원대 진입 가능성지난해 달러당 원화값은 어느 때..",
+          "title": "“항공권 안끊을수가 없네”…달러 1200원·엔화 700원대 전망 나왔다"
+        },
+        {
+          "id": "https://www.yna.co.kr/view/AKR20261231152800002",
+          "link": "https://www.yna.co.kr/view/AKR20261231152800002",
+          "published": "2026-12-31T18:46:03+09:00",
+          "published_dt": "2026-12-31T18:46:03+09:00",
+          "source": "연합뉴스 경제",
+          "source_category": "경제",
+          "summary": "(서울=연합뉴스) 채새롬 기자 = 외환당국이 올해 3분기 외환시장에서 시장 안정 조치 내역 공개 이후 최대 규모인 180억달러를 순매수한 것으로...",
+          "title": "환율 하락에 외환당국 3분기 180억달러 순매수…역대 최대"
+        }
+      ],
+      "kr_comment": "달러 강세는 원화 약세로 이어져 외국인 자금 이탈을 자극할 수 있습니다. 다만 원화 약세는 수출 기업의 가격 경쟁력에는 유리하게 작용하는 양면성이 있습니다.",
+      "name": "달러·환율"
+    }
+  ],
+  "sector_topics": [
+    {
+      "count": 10,
+      "description": "미국 반도체 정책·업황과 한국 반도체 밸류체인",
+      "icon": "▣",
+      "items": [
+        {
+          "id": "https://www.mk.co.kr/news/stock/12246674",
+          "link": "https://www.mk.co.kr/news/stock/12246674",
+          "published": "2026-12-31T08:48:21+09:00",
+          "published_dt": "2026-12-31T08:48:21+09:00",
+          "source": "매일경제 증권",
+          "source_category": "증시",
+          "summary": "대신證 “코스피 역사적저평가” 진단 삼성전자 4분기 영업익 126조 전망 로봇·자율주행 섹터 순환매 기대감 美 금리인상·미중 반도체 갈등 변수올해 사상 처음 9000선을 돌파했다가..",
+          "title": "‘어게인 9천피’ 첫 단추는 삼전 실적·CES…미워도 다시볼 종목 있다는데 [오늘 나온 보고서]"
+        },
+        {
+          "id": "https://www.yna.co.kr/view/AKR20270101032500003",
+          "link": "https://www.yna.co.kr/view/AKR20270101032500003",
+          "published": "2027-01-01T11:14:45+09:00",
+          "published_dt": "2027-01-01T11:14:45+09:00",
+          "source": "연합뉴스 경제",
+          "source_category": "경제",
+          "summary": "(세종=연합뉴스) 김동호 기자 = 대한민국의 한해 수출이 사상 처음으로 1조달러를 돌파한데 이어 순식간에 1조2천억달러에 육박하면서 올해에도 이...",
+          "title": "반도체가 쏘아올린 수출 1조2천억달러…새해에도 이어지나"
+        },
+        {
+          "id": "https://www.mk.co.kr/news/stock/12247903",
+          "link": "https://www.mk.co.kr/news/stock/12247903",
+          "published": "2027-01-02T06:04:21+09:00",
+          "published_dt": "2027-01-02T06:04:21+09:00",
+          "source": "매일경제 증권",
+          "source_category": "증시",
+          "summary": "지난해 미국 M7 주식 결산 애플·아마존 웃고 엔비디아·테슬라 우울그간 동반 상승을 통해 미국과 글로벌 증시 상승세를 선도해왔던 미국 빅테크 기업들인 ‘매그니피센트7(M7)’이 지..",
+          "title": "“젠슨황 한대 쥐어박고 싶습니다”…빅테크 서학개미 성적표 까보니"
+        },
+        {
+          "id": "https://www.yna.co.kr/view/AKR20270101024900003",
+          "link": "https://www.yna.co.kr/view/AKR20270101024900003",
+          "published": "2027-01-01T09:04:57+09:00",
+          "published_dt": "2027-01-01T09:04:57+09:00",
+          "source": "연합뉴스 경제",
+          "source_category": "경제",
+          "summary": "(",
+          "title": "[속보] 12월 반도체 수출 745억달러…월간 첫 700억달러 돌파"
+        },
+        {
+          "id": "CBMiU0FVX3lxTFBBYVRlM1NfazNKQXlmaWhnSTZTQWlQQjFFSHI2MVUtYllzdW9kdHlvMHdyTnhiSFl0cFpkTGRfbThiQzdRZ0JFYmRERTdheWZhV21B",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBBYVRlM1NfazNKQXlmaWhnSTZTQWlQQjFFSHI2MVUtYllzdW9kdHlvMHdyTnhiSFl0cFpkTGRfbThiQzdRZ0JFYmRERTdheWZhV21B?oc=5",
+          "published": "2026-12-31T09:40:57+00:00",
+          "published_dt": "2026-12-31T09:40:57+00:00",
+          "source": "Google News - US Economy",
+          "source_category": "글로벌",
+          "summary": "South Korea Manufacturing Industry Slump: Overshadowed by Booming Semiconductor Sector 36Kr",
+          "title": "South Korea Manufacturing Industry Slump: Overshadowed by Booming Semiconductor Sector - 36Kr"
+        }
+      ],
+      "name": "반도체",
+      "stocks": [
+        {
+          "code": "005930",
+          "market": "KOSPI",
+          "name": "삼성전자",
+          "note": "메모리·파운드리, 테일러 공장 양산"
+        },
+        {
+          "code": "000660",
+          "market": "KOSPI",
+          "name": "SK하이닉스",
+          "note": "HBM 글로벌 1위, 엔비디아 공급"
+        },
+        {
+          "code": "042700",
+          "market": "KOSPI",
+          "name": "한미반도체",
+          "note": "HBM TC본더 글로벌 1위"
+        },
+        {
+          "code": "039030",
+          "market": "KOSDAQ",
+          "name": "이오테크닉스",
+          "note": "레이저 어닐링 장비"
+        },
+        {
+          "code": "403870",
+          "market": "KOSDAQ",
+          "name": "HPSP",
+          "note": "고압 수소 어닐링 독점"
+        },
+        {
+          "code": "058470",
+          "market": "KOSDAQ",
+          "name": "리노공업",
+          "note": "반도체 테스트 소켓"
+        }
+      ]
+    },
+    {
+      "count": 7,
+      "description": "미국 국방·우주 정책과 K-방산 수출",
+      "icon": "✦",
+      "items": [
+        {
+          "id": "https://www.yna.co.kr/view/AKR20270102022752099",
+          "link": "https://www.yna.co.kr/view/AKR20270102022752099",
+          "published": "2027-01-02T11:40:39+09:00",
+          "published_dt": "2027-01-02T11:40:39+09:00",
+          "source": "연합뉴스 국제",
+          "source_category": "글로벌",
+          "summary": "(카이로·요하네스버그·이스탄불=연합뉴스) 김상훈 나확진 류미나 특파원 = 이란군이 미국과 이스라엘의 자국 공격을 공식 확인하고 이스라엘과 미군기...",
+          "title": "[美 이란공격 재개] 이란, 이스라엘·UAE 등에 미사일 반격…중동 확전(종합2보)"
+        },
+        {
+          "id": "https://www.yna.co.kr/view/AKR20270102022751099",
+          "link": "https://www.yna.co.kr/view/AKR20270102022751099",
+          "published": "2027-01-02T10:05:14+09:00",
+          "published_dt": "2027-01-02T10:05:14+09:00",
+          "source": "연합뉴스 국제",
+          "source_category": "글로벌",
+          "summary": "(요하네스버그·이스탄불=연합뉴스) 나확진 류미나 특파원 = 이란군이 미국과 이스라엘의 자국 공격을 공식 확인하고 이스라엘과 미군기지가 있는 역내...",
+          "title": "[美 이란공격 재개] 이란 \"중대한 결과 초래할것\"…이스라엘에 미사일 반격(종합)"
+        },
+        {
+          "id": "https://www.yna.co.kr/view/AKR20270102063551082",
+          "link": "https://www.yna.co.kr/view/AKR20270102063551082",
+          "published": "2027-01-03T00:14:01+09:00",
+          "published_dt": "2027-01-03T00:14:01+09:00",
+          "source": "연합뉴스 국제",
+          "source_category": "글로벌",
+          "summary": "(베를린=연합뉴스) 김계연 특파원 = 이란이 2일(현지시간) 미국과 이스라엘의 대규모 공습에 대한 보복으로 동지중해 유럽연합(EU) 회원국 키프...",
+          "title": "[美 이란 공격] 이란, 키프로스 영국군 기지에 미사일 공습(종합)"
+        },
+        {
+          "id": "https://www.mk.co.kr/news/world/12247997",
+          "link": "https://www.mk.co.kr/news/world/12247997",
+          "published": "2027-01-02T14:33:07+09:00",
+          "published_dt": "2027-01-02T14:33:07+09:00",
+          "source": "매일경제 국제",
+          "source_category": "글로벌",
+          "summary": "포르도 핵시설 등 이란 전역 피격 이란 안보수장 “동맹국까지 치명타”미국·이스라엘의 대규모 공습 직후 이란이 이스라엘과 중동 내 미군 기지를 겨냥해 미사일·드론 보복에 나서면서 중..",
+          "title": "“미사일·드론 공격, 8개월여만 전면전”…이란, 중동 곳곳 대대적 보복"
+        },
+        {
+          "id": "https://www.yna.co.kr/view/AKR20270102063500082",
+          "link": "https://www.yna.co.kr/view/AKR20270102063500082",
+          "published": "2027-01-02T17:58:06+09:00",
+          "published_dt": "2027-01-02T17:58:06+09:00",
+          "source": "연합뉴스 국제",
+          "source_category": "글로벌",
+          "summary": "(베를린=연합뉴스) 김계연 특파원 = 이란이 2일(현지시간) 미국과 이스라엘의 대규모 공습에 대한 보복으로 영국 군사기지가 있는 동지중해 유럽연...",
+          "title": "[美 이란공격 재개] 이란, 영국군 주둔 키프로스에 미사일 발사"
+        }
+      ],
+      "name": "방산·우주",
+      "stocks": [
+        {
+          "code": "012450",
+          "market": "KOSPI",
+          "name": "한화에어로스페이스",
+          "note": "K9·우주발사체"
+        },
+        {
+          "code": "064350",
+          "market": "KOSPI",
+          "name": "현대로템",
+          "note": "K2 전차 수출"
+        },
+        {
+          "code": "079550",
+          "market": "KOSPI",
+          "name": "LIG넥스원",
+          "note": "유도무기, 美 수출 추진"
+        },
+        {
+          "code": "047810",
+          "market": "KOSPI",
+          "name": "한국항공우주",
+          "note": "FA-50·KF-21"
+        },
+        {
+          "code": "099320",
+          "market": "KOSDAQ",
+          "name": "쎄트렉아이",
+          "note": "위성 시스템"
+        }
+      ]
+    },
+    {
+      "count": 6,
+      "description": "미국 AI·빅테크 CAPEX와 한국 인프라 수혜주",
+      "icon": "◎",
+      "items": [
+        {
+          "id": "https://www.mk.co.kr/news/stock/12246051",
+          "link": "https://www.mk.co.kr/news/stock/12246051",
+          "published": "2026-12-30T15:24:44+09:00",
+          "published_dt": "2026-12-30T15:24:44+09:00",
+          "source": "매일경제 증권",
+          "source_category": "증시",
+          "summary": "KODEX 미국AI에이전트액티브 2주 수익률 13%…액티브 ETF 1위 앤트로픽·메타 비중 43% 달해인공지능(AI) 산업의 성장 동력이 인프라 확충에서 수익 창출로 이동하면서 A..",
+          "title": "“이젠 AI로 돈 버는 기업에 베팅”…한 달 새 31% 뛴 ETF 눈길"
+        },
+        {
+          "id": "https://www.mk.co.kr/news/business/12247967",
+          "link": "https://www.mk.co.kr/news/business/12247967",
+          "published": "2027-01-02T10:36:43+09:00",
+          "published_dt": "2027-01-02T10:36:43+09:00",
+          "source": "매일경제 증권",
+          "source_category": "증시",
+          "summary": "작년 XLE 총수익률 40% S&P500은 6% 그쳐 대조 빅테크 부진 속 에너지 주도 배당주로 변동성 낮출 필요2026년 미국 증시에서 가장 돋보인 업종은 에너지였다. 인공지능(..",
+          "title": "美 에너지 주식, AI주 압도…이란 대공습에 올해도 ‘기름주’ 담아야 하나"
+        },
+        {
+          "id": "https://www.mk.co.kr/news/world/12247908",
+          "link": "https://www.mk.co.kr/news/world/12247908",
+          "published": "2027-01-02T06:50:35+09:00",
+          "published_dt": "2027-01-02T06:50:35+09:00",
+          "source": "매일경제 국제",
+          "source_category": "글로벌",
+          "summary": "인공지능(AI)을 활용한 사이버 공격이 미국 정부기관과 공공서비스를 잇달아 겨냥하면서 5개 주가 비상사태를 선포했다. 해커들이 AI를 이용해 보안 취약점을 찾아내고 공격에 활용하면..",
+          "title": "AI 활용 해킹 확산에 미국 5개 주 ‘사이버 비상사태’ 선포"
+        },
+        {
+          "id": "https://www.mk.co.kr/news/stock/12246725",
+          "link": "https://www.mk.co.kr/news/stock/12246725",
+          "published": "2026-12-31T10:07:01+09:00",
+          "published_dt": "2026-12-31T10:07:01+09:00",
+          "source": "매일경제 증권",
+          "source_category": "증시",
+          "summary": "안녕하세요. 미국 주식 핫 이슈 종목을 분석해드리는 AI 기자 ‘MK시그널’입니다. 트레블러스(TRV)의 매수 신호가 발생했습니다. MK시그널에 따르면 트레블러스는 지난 26년 1..",
+          "title": "[MK시그널] 손해보험 기업 트레블러스, 매수신호 발생"
+        },
+        {
+          "id": "https://www.mk.co.kr/news/world/12247977",
+          "link": "https://www.mk.co.kr/news/world/12247977",
+          "published": "2027-01-02T11:33:07+09:00",
+          "published_dt": "2027-01-02T11:33:07+09:00",
+          "source": "매일경제 국제",
+          "source_category": "글로벌",
+          "summary": "도널드 트럼프 미국 대통령이 이란의 지하 핵시설이 있는 것으로 알려진 곡괭이산(Pickaxe Mountain)에 대한 추가 타격 가능성을 언급했다. 미국과 이스라엘의 대이란 군사작..",
+          "title": "트럼프 “이란 곡괭이산 타격 가능성 커”…추가 공습 시사"
+        }
+      ],
+      "name": "AI·빅테크",
+      "stocks": [
+        {
+          "code": "000660",
+          "market": "KOSPI",
+          "name": "SK하이닉스",
+          "note": "AI 서버 HBM 수요 직결"
+        },
+        {
+          "code": "035420",
+          "market": "KOSPI",
+          "name": "네이버",
+          "note": "하이퍼클로바X, 소버린 AI"
+        },
+        {
+          "code": "012510",
+          "market": "KOSPI",
+          "name": "더존비즈온",
+          "note": "기업용 AI SaaS"
+        },
+        {
+          "code": "041020",
+          "market": "KOSDAQ",
+          "name": "폴라리스오피스",
+          "note": "AI 오피스 소프트웨어"
+        },
+        {
+          "code": "093320",
+          "market": "KOSDAQ",
+          "name": "케이아이엔엑스",
+          "note": "데이터센터·인터넷 인프라"
+        }
+      ]
+    },
+    {
+      "count": 6,
+      "description": "미국 무역·관세 정책과 한국 수출 산업 전반",
+      "icon": "⚖",
+      "items": [
+        {
+          "id": "https://www.mk.co.kr/news/economy/12247185",
+          "link": "https://www.mk.co.kr/news/economy/12247185",
+          "published": "2026-12-31T17:08:54+09:00",
+          "published_dt": "2026-12-31T17:08:54+09:00",
+          "source": "매일경제 경제",
+          "source_category": "경제",
+          "summary": "2026년 국내 산업기술인력 채용 규모가 5년 만에 감소세로 돌아선 가운데 기업의 '경력직 선호'가 한층 뚜렷해지고 있다. 31일 산업통상부가 발표한 '2026년 산업기술인력 수급..",
+          "title": "산업기술인력 채용 … 5년 만에 감소 전환"
+        },
+        {
+          "id": "https://www.yna.co.kr/view/AKR20270102031200073",
+          "link": "https://www.yna.co.kr/view/AKR20270102031200073",
+          "published": "2027-01-02T10:37:23+09:00",
+          "published_dt": "2027-01-02T10:37:23+09:00",
+          "source": "연합뉴스 국제",
+          "source_category": "글로벌",
+          "summary": "(도쿄=연합뉴스) 조성미 특파원 = 일본무역회 회장인 오카후지 마사히로 이토추상사 최고경영자(CEO)가 일본이 상품을 팔아 수익을 내는 나라에서...",
+          "title": "\"日 무역수지 6년연속 적자…올해 경상수지 최대 흑자 전망\""
+        },
+        {
+          "id": "https://www.mk.co.kr/news/world/12247848",
+          "link": "https://www.mk.co.kr/news/world/12247848",
+          "published": "2027-01-01T17:36:17+09:00",
+          "published_dt": "2027-01-01T17:36:17+09:00",
+          "source": "매일경제 국제",
+          "source_category": "글로벌",
+          "summary": "도널드 트럼프 미국 대통령이 새해부터 한국과 캐나다 등 동맹국을 향해 관세를 무기로 한 '강온 양면책'을 펼치고 나섰다. 미국에 자동차 공장을 신증설하는 기업에 대해서는 차량 관..",
+          "title": "트럼프 \"美에 공장지으면 車관세 10%로 낮출 것\""
+        },
+        {
+          "id": "https://www.yna.co.kr/view/AKR20270101025600003",
+          "link": "https://www.yna.co.kr/view/AKR20270101025600003",
+          "published": "2027-01-01T09:05:55+09:00",
+          "published_dt": "2027-01-01T09:05:55+09:00",
+          "source": "연합뉴스 경제",
+          "source_category": "경제",
+          "summary": "(",
+          "title": "[속보] 작년 무역수지 역대 최대 4천48억달러 흑자"
+        },
+        {
+          "id": "https://www.yna.co.kr/view/AKR20261231123000003",
+          "link": "https://www.yna.co.kr/view/AKR20261231123000003",
+          "published": "2026-12-31T16:17:34+09:00",
+          "published_dt": "2026-12-31T16:17:34+09:00",
+          "source": "연합뉴스 경제",
+          "source_category": "경제",
+          "summary": "(서울=연합뉴스) 장보인 기자 = 산업통상부 김정관 장관이 31일 방한한 조나단 크레이스-톰킨스 미국 알래스카 신임 주지사를 만나 알래스카 액화...",
+          "title": "산업장관, 알래스카 주지사 면담…LNG 사업성 제고방안 논의"
+        }
+      ],
+      "name": "무역·관세",
+      "stocks": [
+        {
+          "code": "005930",
+          "market": "KOSPI",
+          "name": "삼성전자",
+          "note": "반도체 대미 수출 최대"
+        },
+        {
+          "code": "005380",
+          "market": "KOSPI",
+          "name": "현대차",
+          "note": "자동차 관세 직접 영향"
+        },
+        {
+          "code": "005490",
+          "market": "KOSPI",
+          "name": "포스코홀딩스",
+          "note": "철강 232조 관세"
+        },
+        {
+          "code": "066570",
+          "market": "KOSPI",
+          "name": "LG전자",
+          "note": "가전 대미 수출·현지 생산"
+        },
+        {
+          "code": "161390",
+          "market": "KOSPI",
+          "name": "한국타이어앤테크놀로지",
+          "note": "타이어 관세 이슈"
+        }
+      ]
+    },
+    {
+      "count": 2,
+      "description": "미국 자동차·배터리 정책과 한국 모빌리티 밸류체인",
+      "icon": "▥",
+      "items": [
+        {
+          "id": "https://www.mk.co.kr/news/business/12247889",
+          "link": "https://www.mk.co.kr/news/business/12247889",
+          "published": "2027-01-01T20:51:34+09:00",
+          "published_dt": "2027-01-01T20:51:34+09:00",
+          "source": "매일경제 경제",
+          "source_category": "경제",
+          "summary": "새해 첫날 테슬라 가격 인상 모델Y·모델3 최대 170만원↑ 보조금·세제 혜택까지 줄어새해 첫날 테슬라가 국내 전기차 가격표를 바꿨다. 모델Y와 모델3의 고가 트림 가격은 최대 1..",
+          "title": "“여보, 내가 어제라도 사자고 했잖아”…170만원 인상에 부담 커진 예비 차주들"
+        },
+        {
+          "id": "https://www.yna.co.kr/view/AKR20270101065500003",
+          "link": "https://www.yna.co.kr/view/AKR20270101065500003",
+          "published": "2027-01-01T19:48:43+09:00",
+          "published_dt": "2027-01-01T19:48:43+09:00",
+          "source": "연합뉴스 경제",
+          "source_category": "경제",
+          "summary": "(서울=연합뉴스) 김윤구 기자 = 테슬라가 새해 첫날 국내에서 판매하는 전기차 모델Y와 모델3의 가격을 최대 170만원 인상했다.",
+          "title": "테슬라, 모델Y·모델3 가격 최대 170만원 기습 인상"
+        }
+      ],
+      "name": "자동차·2차전지",
+      "stocks": [
+        {
+          "code": "005380",
+          "market": "KOSPI",
+          "name": "현대차",
+          "note": "조지아 메타플랜트 가동"
+        },
+        {
+          "code": "000270",
+          "market": "KOSPI",
+          "name": "기아",
+          "note": "미국 현지 생산 확대"
+        },
+        {
+          "code": "012330",
+          "market": "KOSPI",
+          "name": "현대모비스",
+          "note": "부품 현지화"
+        },
+        {
+          "code": "373220",
+          "market": "KOSPI",
+          "name": "LG에너지솔루션",
+          "note": "IRA 보조금 최대 수혜"
+        },
+        {
+          "code": "006400",
+          "market": "KOSPI",
+          "name": "삼성SDI",
+          "note": "미국 합작공장 확대"
+        },
+        {
+          "code": "247540",
+          "market": "KOSDAQ",
+          "name": "에코프로비엠",
+          "note": "양극재 북미 공급망"
+        }
+      ]
+    },
+    {
+      "count": 1,
+      "description": "한미 조선 협력과 미국 해양 정책",
+      "icon": "▦",
+      "items": [
+        {
+          "id": "https://www.yna.co.kr/view/AKR20270102047500079",
+          "link": "https://www.yna.co.kr/view/AKR20270102047500079",
+          "published": "2027-01-02T14:28:09+09:00",
+          "published_dt": "2027-01-02T14:28:09+09:00",
+          "source": "연합뉴스 국제",
+          "source_category": "글로벌",
+          "summary": "(카이로=연합뉴스) 김상훈 특파원 = 이란 혁명수비대(IRGC)가 미국과 이스라엘의 공습에 맞서 2일(현지시간) 오후 5시를 기해 페르시아만과 ...",
+          "title": "[美 이란공격 재개] 이란 혁수대 \"페르시아만·오만해 유조선 접안 전면 금지\""
+        }
+      ],
+      "name": "조선·해운",
+      "stocks": [
+        {
+          "code": "329180",
+          "market": "KOSPI",
+          "name": "HD현대중공업",
+          "note": "美 함정 MRO·MASGA 핵심"
+        },
+        {
+          "code": "042660",
+          "market": "KOSPI",
+          "name": "한화오션",
+          "note": "필리 조선소 인수, 美 현지"
+        },
+        {
+          "code": "010140",
+          "market": "KOSPI",
+          "name": "삼성중공업",
+          "note": "LNG선 수주 강세"
+        },
+        {
+          "code": "009540",
+          "market": "KOSPI",
+          "name": "HD한국조선해양",
+          "note": "조선 지주회사"
+        },
+        {
+          "code": "011200",
+          "market": "KOSPI",
+          "name": "HMM",
+          "note": "미주 노선 컨테이너 운임"
+        }
+      ]
+    },
+    {
+      "count": 1,
+      "description": "미국 전력 수요 급증과 한국 원전·전력기기 수출",
+      "icon": "☼",
+      "items": [
+        {
+          "id": "https://www.yna.co.kr/view/AKR20270102041700079",
+          "link": "https://www.yna.co.kr/view/AKR20270102041700079",
+          "published": "2027-01-02T12:43:39+09:00",
+          "published_dt": "2027-01-02T12:43:39+09:00",
+          "source": "연합뉴스 국제",
+          "source_category": "글로벌",
+          "summary": "(카이로=연합뉴스) 김상훈 특파원 = 미국과 이스라엘의 대이란 공습이 재개된 가운데 이란의 핵심 우라늄 농축 시설인 포르도 핵시설도 공격받은 것...",
+          "title": "[美 이란공격 재개] 이란 원자력청 \"포르도 핵시설 피격…방사능 위험 없어\""
+        }
+      ],
+      "name": "원전·전력기기",
+      "stocks": [
+        {
+          "code": "034020",
+          "market": "KOSPI",
+          "name": "두산에너빌리티",
+          "note": "SMR 파운드리, 웨스팅하우스 협력"
+        },
+        {
+          "code": "267260",
+          "market": "KOSPI",
+          "name": "HD현대일렉트릭",
+          "note": "북미 변압기 수주 폭증"
+        },
+        {
+          "code": "298040",
+          "market": "KOSPI",
+          "name": "효성중공업",
+          "note": "미국 초고압 변압기 공장"
+        },
+        {
+          "code": "010120",
+          "market": "KOSPI",
+          "name": "LS ELECTRIC",
+          "note": "배전기기·북미 데이터센터"
+        },
+        {
+          "code": "052690",
+          "market": "KOSPI",
+          "name": "한전기술",
+          "note": "원전 설계"
+        },
+        {
+          "code": "033100",
+          "market": "KOSDAQ",
+          "name": "제룡전기",
+          "note": "미국향 변압기 수출"
+        }
+      ]
+    },
+    {
+      "count": 1,
+      "description": "미국 FDA·약가 정책과 한국 바이오 기업",
+      "icon": "✚",
+      "items": [
+        {
+          "id": "https://www.yna.co.kr/view/AKR20261231085600017",
+          "link": "https://www.yna.co.kr/view/AKR20261231085600017",
+          "published": "2027-01-02T10:00:03+09:00",
+          "published_dt": "2027-01-02T10:00:03+09:00",
+          "source": "연합뉴스 경제",
+          "source_category": "경제",
+          "summary": "(서울=연합뉴스) 신선미 기자 = 국내 제약·바이오 기업들이 글로벌 사업 확대를 목표로 새해 대외 행보에 나선다.",
+          "title": "[바이오사이언스] K바이오, 새해 JP모건 출격…글로벌 확장 승부수"
+        }
+      ],
+      "name": "바이오·헬스케어",
+      "stocks": [
+        {
+          "code": "207940",
+          "market": "KOSPI",
+          "name": "삼성바이오로직스",
+          "note": "CDMO 글로벌 1위"
+        },
+        {
+          "code": "068270",
+          "market": "KOSPI",
+          "name": "셀트리온",
+          "note": "바이오시밀러 미국 판매"
+        },
+        {
+          "code": "326030",
+          "market": "KOSPI",
+          "name": "SK바이오팜",
+          "note": "美 직판 뇌전증 신약"
+        },
+        {
+          "code": "000100",
+          "market": "KOSPI",
+          "name": "유한양행",
+          "note": "렉라자 미국 승인"
+        },
+        {
+          "code": "196170",
+          "market": "KOSDAQ",
+          "name": "알테오젠",
+          "note": "SC제형 변환 플랫폼"
+        }
+      ]
+    }
+  ],
+  "total_count": 196,
+  "uncategorized": [
+    {
+      "id": "https://www.yna.co.kr/view/AKR20270102067652082",
+      "link": "https://www.yna.co.kr/view/AKR20270102067652082",
+      "published": "2027-01-03T01:41:53+09:00",
+      "published_dt": "2027-01-03T01:41:53+09:00",
+      "source": "연합뉴스 국제",
+      "source_category": "글로벌",
+      "summary": "(베를린=연합뉴스) 김계연 특파원 = 유럽은 2일(현지시간) 미국·이스라엘과 이란이 다시 무력 충돌하자 양측에 대화로 문제를 해결하라고 촉구했다...",
+      "title": "[美 이란 공격] 유럽, 양측에 협상 촉구…EU 외무장관 소집(종합2보)"
+    },
+    {
+      "id": "https://www.yna.co.kr/view/AKR20270103001500109",
+      "link": "https://www.yna.co.kr/view/AKR20270103001500109",
+      "published": "2027-01-03T01:38:58+09:00",
+      "published_dt": "2027-01-03T01:38:58+09:00",
+      "source": "연합뉴스 국제",
+      "source_category": "글로벌",
+      "summary": "(로마=연합뉴스) 민경락 특파원 = 베냐민 네타냐후 전 이스라엘 총리가 2일(현지시간) 가디 아이젠코트 총리 정부의 대이란 공격에 지지 입장을 ...",
+      "title": "[美 이란 공격] 네타냐후 \"아이젠코트 대이란 공격 지지\""
+    },
+    {
+      "id": "https://www.mk.co.kr/news/world/12248078",
+      "link": "https://www.mk.co.kr/news/world/12248078",
+      "published": "2027-01-03T01:22:38+09:00",
+      "published_dt": "2027-01-03T01:22:38+09:00",
+      "source": "매일경제 국제",
+      "source_category": "글로벌",
+      "summary": "미군, 이스라엘과 이란 대규모 공격 링컨·부시함 등 항공모함 2척 배치 F-35·F-15등 공군 타격편대도 출격 첫 타격 뒤 4분만에 2차타격 돌입1일(현지시간) 단행된 미국·이스..",
+      "title": "공중엔 B-1·해상엔 항모 2척…“이란 표적 1000개 이상타격”"
+    },
+    {
+      "id": "https://www.yna.co.kr/view/AKR20270103001400075",
+      "link": "https://www.yna.co.kr/view/AKR20270103001400075",
+      "published": "2027-01-03T01:05:57+09:00",
+      "published_dt": "2027-01-03T01:05:57+09:00",
+      "source": "연합뉴스 국제",
+      "source_category": "글로벌",
+      "summary": "(로스앤젤레스=연합뉴스) 김경윤 특파원 = 미국 합참의장이 이란 재공습 첫날 전방위적인 공격을 통해 이란 전역의 1천여개 표적을 타격했다고 밝혔...",
+      "title": "[美 이란 공격] 美합참의장 \"이란 내 1천여곳 타격…우라늄 처리시설도 표적\""
+    },
+    {
+      "id": "https://www.mk.co.kr/news/world/12248077",
+      "link": "https://www.mk.co.kr/news/world/12248077",
+      "published": "2027-01-03T00:55:43+09:00",
+      "published_dt": "2027-01-03T00:55:43+09:00",
+      "source": "매일경제 국제",
+      "source_category": "글로벌",
+      "summary": "이란 재공습 단행 뒤 기자회견 “민주당과 힘 합치면 전쟁 곧 끝나”도널드 트럼프 미국 대통령은 2일(현지시간) 자신에 대한 탄핵을 거론하는 미국 민주당을 향해 “사악하고 병든 적에..",
+      "title": "트럼프 “美민주당이 이란의 희망”…탄핵 추진 맹비난"
+    }
+  ]
+}
